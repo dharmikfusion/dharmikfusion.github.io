@@ -3,8 +3,8 @@ import PageHead from '../components/PageHead.jsx';
 const videos = [
   // Stage videos are added once their faces are blurred.
   { file: 'gentlemens-dance', title: "The gentlemen's dance", meta: 'About 8 minutes', w: 854, h: 480 },
-  // { file: 'ram-leela', title: 'Ram Leela', meta: 'About 1½ minutes · faces blurred', w: 1024, h: 576 },
-  // { file: 'childrens-song', title: "The children's song", meta: 'About 2 minutes · faces blurred', w: 1024, h: 576 },
+  { file: 'ram-leela', title: 'Ram Leela', meta: 'About 1½ minutes · faces blurred', w: 1024, h: 576 },
+  { file: 'childrens-song', title: "The children's song", meta: 'About 2 minutes · faces blurred', w: 1024, h: 576 },
 ];
 
 export default function Videos() {
