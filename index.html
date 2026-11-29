@@ -109,6 +109,19 @@
   h3 { margin: 10px 0 2px; font: 700 1.2rem/1.4 var(--df-font-body); color: var(--df-navy); }
   .meta { margin: 0; font-size: .9rem; color: var(--df-teal); font-weight: 600; }
 
+  /* Sponsors */
+  .sponsors { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 20px; margin-bottom: 28px; }
+  .sponsor { display: flex; gap: 16px; align-items: flex-start; background: var(--df-white); border-top: 4px solid var(--df-gold); border-radius: 8px; padding: 20px; box-shadow: 0 2px 10px rgba(28, 33, 85, .08); }
+  .sponsor > div:last-child { min-width: 0; }
+  .sponsor h3 { margin: 0 0 6px; font: 700 1.3rem/1.3 var(--df-font-heading); }
+  .sponsor p { margin: 0 0 8px; }
+  .sponsor .role { margin: 0 0 4px; font-weight: 700; font-size: .75rem; letter-spacing: .2em; text-transform: uppercase; color: var(--df-teal); }
+  .mono { flex: none; width: 56px; height: 56px; display: grid; place-items: center; background: var(--df-navy); color: var(--df-gold); font: 700 1.6rem var(--df-font-heading); border-radius: 50%; }
+  .pitch { background: var(--df-sand); border-radius: 10px; padding: 24px; display: grid; gap: 12px; justify-items: start; }
+  .pitch h3 { margin: 0; font: 700 1.5rem/1.3 var(--df-font-heading); }
+  .pitch p, .pitch ul { margin: 0; max-width: 44rem; }
+  .pitch ul { padding-left: 1.2em; display: grid; gap: 4px; }
+
   /* Get connected */
   .connect { display: grid; gap: 16px; justify-items: center; text-align: center; }
   .connect p { margin: 0; max-width: 36rem; }
@@ -157,6 +170,7 @@
       <a href="#diwali">Diwali 2026</a>
       <a href="#photos">Photos</a>
       <a href="#videos">Videos</a>
+      <a href="#sponsors">Sponsors</a>
       <a href="#connect">Get connected</a>
     </nav>
   </div>
@@ -182,12 +196,12 @@
   <section id="diwali" class="band">
     <div class="wrap feature">
       <figure>
-        <img src="images/community-group.jpg" width="1600" height="731" alt="The Dharmik Fusion community gathered on stage under marigold garlands">
+        <img src="images/dance-finale.jpg" width="1600" height="1066" alt="Dancers in bright flowing skirts striking a final pose in front of the Dharmik Fusion Cultural Club banner">
       </figure>
       <div>
-        <p class="label">Our first celebration</p>
+        <p class="label">Our latest celebration</p>
         <h2>Diwali 2026</h2>
-        <p>Families came together for an evening of performances, music, dance and good food. Thank you to everyone who performed, volunteered and joined us.</p>
+        <p>Families from across the Quarry came together for an evening of dance, song, children's performances and a shared Diwali dinner. Thank you to everyone who performed, volunteered, sponsored and joined us.</p>
         <a href="#photos">See the photos</a>
       </div>
     </div>
@@ -196,14 +210,18 @@
   <section id="photos">
     <div class="wrap">
       <h2>Photos</h2>
-      <p class="sub">Moments from this year's celebration. Tap a photo to see it larger.</p>
+      <p class="sub">Moments from Diwali 2026. Tap a photo to see it larger. Children's faces are blurred to protect their privacy.</p>
       <div class="wall">
-        <figure><button type="button" data-full="images/stage-play.jpg" data-caption="A scene from the children's play"><img src="images/stage-play-sm.jpg" width="720" height="540" loading="lazy" alt="Children performing a play on a stage decorated with marigold garlands"></button><figcaption>A scene from the children's play</figcaption></figure>
-        <figure><button type="button" data-full="images/backstage.jpg" data-caption="Waiting in the wings"><img src="images/backstage-sm.jpg" width="405" height="720" loading="lazy" alt="Young performers in costume at the side of the stage"></button><figcaption>Waiting in the wings</figcaption></figure>
-        <figure><button type="button" data-full="images/performers.jpg" data-caption="Young performers in costume"><img src="images/performers-sm.jpg" width="720" height="480" loading="lazy" alt="Children in traditional costume speaking on stage"></button><figcaption>Young performers in costume</figcaption></figure>
-        <figure><button type="button" data-full="images/welcome-address.jpg" data-caption="Welcome address"><img src="images/welcome-address-sm.jpg" width="540" height="720" loading="lazy" alt="A woman in a sari giving a speech on stage"></button><figcaption>Welcome address</figcaption></figure>
-        <figure><button type="button" data-full="images/certificate.jpg" data-caption="Celebrating our performers"><img src="images/certificate-sm.jpg" width="480" height="720" loading="lazy" alt="A young performer receiving a certificate on stage"></button><figcaption>Celebrating our performers</figcaption></figure>
-        <figure><button type="button" data-full="images/little-ones.jpg" data-caption="Our youngest guests"><img src="images/little-ones-sm.jpg" width="405" height="720" loading="lazy" alt="Young children in festive dress on the stage"></button><figcaption>Our youngest guests</figcaption></figure>
+        <figure><button type="button" data-full="images/hosts-welcome.jpg" data-caption="Welcome to the evening"><img src="images/hosts-welcome-sm.jpg" width="760" height="507" loading="lazy" alt="The evening's hosts welcoming guests on stage"></button><figcaption>Welcome to the evening</figcaption></figure>
+        <figure><button type="button" data-full="images/childrens-song.jpg" data-caption="The children's song"><img src="images/childrens-song-sm.jpg" width="760" height="507" loading="lazy" alt="A group of children in festive dress singing on stage, faces blurred"></button><figcaption>The children's song</figcaption></figure>
+        <figure><button type="button" data-full="images/ladies-dance.jpg" data-caption="The ladies' dance"><img src="images/ladies-dance-sm.jpg" width="760" height="507" loading="lazy" alt="Women in black tops and bright flowing skirts dancing on stage"></button><figcaption>The ladies' dance</figcaption></figure>
+        <figure><button type="button" data-full="images/childrens-parade.jpg" data-caption="Our young performers in festive dress"><img src="images/childrens-parade-sm.jpg" width="760" height="507" loading="lazy" alt="Children in traditional outfits lined up on stage with their teacher, faces blurred"></button><figcaption>Our young performers in festive dress</figcaption></figure>
+        <figure><button type="button" data-full="images/dance-troupe.jpg" data-caption="A second dance troupe takes a bow"><img src="images/dance-troupe-sm.jpg" width="760" height="507" loading="lazy" alt="A group of women in colourful outfits posing on stage after their dance"></button><figcaption>A second dance troupe takes a bow</figcaption></figure>
+        <figure><button type="button" data-full="images/childrens-play.jpg" data-caption="A scene from the children's play"><img src="images/childrens-play-sm.jpg" width="760" height="507" loading="lazy" alt="Three children in costume performing a play, faces blurred"></button><figcaption>A scene from the children's play</figcaption></figure>
+        <figure><button type="button" data-full="images/song-performance.jpg" data-caption="A song for Diwali"><img src="images/song-performance-sm.jpg" width="760" height="507" loading="lazy" alt="A woman in a yellow sari singing in front of the club banner"></button><figcaption>A song for Diwali</figcaption></figure>
+        <figure><button type="button" data-full="images/dinner-buffet.jpg" data-caption="The Diwali dinner"><img src="images/dinner-buffet-sm.jpg" width="760" height="507" loading="lazy" alt="Guests serving themselves from the dinner buffet"></button><figcaption>The Diwali dinner</figcaption></figure>
+        <figure><button type="button" data-full="images/performers-finale.jpg" data-caption="All our young performers together"><img src="images/performers-finale-sm.jpg" width="760" height="507" loading="lazy" alt="The full cast of young performers in costume on stage, faces blurred"></button><figcaption>All our young performers together</figcaption></figure>
+        <figure><button type="button" data-full="images/stage-backdrop.jpg" data-caption="The stage, ready for the evening"><img src="images/stage-backdrop-sm.jpg" width="760" height="507" loading="lazy" alt="The decorated stage with the Dharmik Fusion Cultural Club banner and a Happy Diwali backdrop"></button><figcaption>The stage, ready for the evening</figcaption></figure>
       </div>
     </div>
   </section>
@@ -221,26 +239,47 @@
         <h3>The gentlemen's dance</h3>
         <p class="meta">About 8 minutes</p>
       </figure>
-      <div class="pair">
-        <figure>
-          <video controls playsinline preload="none" poster="videos/ramayana-performance.jpg" width="832" height="464">
-            <source src="videos/ramayana-performance.mp4" type="video/mp4">
-          </video>
-          <h3>The children's play</h3>
-          <p class="meta">About 2 minutes</p>
-        </figure>
-        <figure>
-          <video controls playsinline preload="none" poster="videos/stage-moment.jpg" width="832" height="464">
-            <source src="videos/stage-moment.mp4" type="video/mp4">
-          </video>
-          <h3>Behind the curtain</h3>
-          <p class="meta">26 seconds</p>
-        </figure>
+    </div>
+  </section>
+
+  <section id="sponsors">
+    <div class="wrap">
+      <p class="label">Thank you</p>
+      <h2>Meet our sponsors</h2>
+      <p class="sub">Our celebrations happen because local businesses stand with us. Their support helps pay for the hall, the stage, the decorations and the moments families remember all year. Please support them in return.</p>
+      <div class="sponsors">
+        <article class="sponsor">
+          <div class="mono" aria-hidden="true">C</div>
+          <div>
+            <p class="role">Catering partner</p>
+            <h3>Chillika Restaurant</h3>
+            <p>Chillika fed our whole community at Diwali, with a generous spread of vegetarian and non-vegetarian dishes.</p>
+            <a href="https://chillika.co.uk" target="_blank" rel="noopener">chillika.co.uk</a>
+          </div>
+        </article>
+        <article class="sponsor">
+          <div class="mono" aria-hidden="true">D</div>
+          <div>
+            <p class="role">Event sponsor</p>
+            <h3>Diva's Beauty</h3>
+            <p>A local beauty salon in Northumberland Heath, proudly supporting families and culture in our neighbourhood.</p>
+          </div>
+        </article>
+      </div>
+      <div class="pitch">
+        <h3>Become a sponsor</h3>
+        <p>Dharmik Fusion Cultural Club brings together families from across Erith to celebrate the festivals, food, music and dance of India, all through the year. Sponsoring the club puts your business in front of a warm, loyal local audience and shows you care about the community you serve.</p>
+        <ul>
+          <li>Meet local families face to face at our celebrations</li>
+          <li>Be thanked on our website and on stage</li>
+          <li>Help keep our events open and affordable for everyone</li>
+        </ul>
+        <a class="btn" href="mailto:dharmikfusion@gmail.com?subject=Sponsoring%20Dharmik%20Fusion%20Cultural%20Club">Talk to us about sponsorship</a>
       </div>
     </div>
   </section>
 
-  <section id="connect">
+  <section id="connect" class="band">
     <div class="wrap connect">
       <p class="label">Join us</p>
       <h2>Get connected</h2>
