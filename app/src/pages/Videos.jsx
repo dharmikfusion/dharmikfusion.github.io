@@ -5,6 +5,9 @@ const videos = [
   { file: 'gentlemens-dance', title: "The gentlemen's dance", meta: 'About 8 minutes', w: 854, h: 480 },
   { file: 'ram-leela', title: 'Ram Leela', meta: 'About 1½ minutes · faces blurred', w: 1024, h: 576 },
   { file: 'childrens-song', title: "The children's song", meta: 'About 2 minutes · faces blurred', w: 1024, h: 576 },
+  { file: 'dance-floor-1', title: 'On the dance floor', meta: 'About 1½ minutes', w: 720, h: 1280 },
+  { file: 'dance-floor-2', title: 'Dancing into the night', meta: 'About 1 minute', w: 720, h: 1280 },
+  { file: 'dance-floor-3', title: 'Disco highlights', meta: 'About 1½ minutes', w: 720, h: 1280 },
 ];
 
 export default function Videos() {
@@ -12,7 +15,7 @@ export default function Videos() {
   return (
     <>
       <PageHead label="Videos" title="Highlights from the stage">
-        Children's faces are blurred to protect their privacy.
+        Faces are blurred in the children's stage performances.
       </PageHead>
       <section className="band">
         <div className="wrap videos">
