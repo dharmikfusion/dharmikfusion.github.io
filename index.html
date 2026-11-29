@@ -139,6 +139,20 @@
   .tier.inkind { border: 2px dashed var(--df-gold); background: transparent; }
   .pitch { align-items: center; }
 
+  .programme { display: grid; gap: 28px; align-items: start; }
+  .agenda { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; max-width: 34rem; }
+  .agenda li { display: grid; grid-template-columns: 11rem 1fr; gap: 12px; align-items: center; background: var(--df-white); border: 2px solid var(--df-sand); border-radius: 999px; padding: 10px 20px; }
+  .agenda time { white-space: nowrap; font-weight: 700; color: var(--df-teal); font-variant-numeric: tabular-nums; }
+  .poster { justify-self: center; max-width: 340px; }
+  .poster img { width: 100%; height: auto; display: block; border-radius: 8px; box-shadow: 0 6px 18px rgba(28, 33, 85, .15); }
+  .tier-head { margin: 24px 0 12px; font: 700 .85rem/1.3 var(--df-font-body); letter-spacing: .2em; text-transform: uppercase; color: var(--df-teal); }
+  .tier-head.gold-head { margin-top: 0; color: var(--df-red); }
+  .sponsors.one { grid-template-columns: minmax(0, 1fr); }
+  .sponsor .logo { flex: none; width: 104px; height: 80px; object-fit: contain; background: var(--df-white); border-radius: 6px; }
+  .thanks-poster { margin: 8px auto 40px; }
+  @media (max-width: 520px) { .agenda li { grid-template-columns: 1fr; gap: 0; border-radius: 14px; } .sponsor { flex-direction: column; } }
+  @media (min-width: 860px) { .programme { grid-template-columns: 1fr 340px; } }
+
   /* Get connected */
   .connect { display: grid; gap: 16px; justify-items: center; text-align: center; }
   .connect p { margin: 0; max-width: 36rem; }
@@ -185,6 +199,7 @@
     </a>
     <nav aria-label="Sections">
       <a href="#diwali">Diwali 2026</a>
+      <a href="#programme">Programme</a>
       <a href="#photos">Photos</a>
       <a href="#diwali-2023">2023</a>
       <a href="#videos">Videos</a>
@@ -225,7 +240,29 @@
     </div>
   </section>
 
-  <section id="photos">
+  <section id="programme">
+    <div class="wrap programme">
+      <div>
+        <p class="label">Saturday 14 November 2026</p>
+        <h2>Diwali Utsav 2026 programme</h2>
+        <p class="sub">How the evening unfolded.</p>
+        <ol class="agenda">
+          <li><time>5.30 – 7.30 pm</time><span>Programme and performances</span></li>
+          <li><time>7.30 – 8.00 pm</time><span>Starters</span></li>
+          <li><time>8.00 – 8.15 pm</time><span>Vote of thanks</span></li>
+          <li><time>8.15 – 9.15 pm</time><span>Dinner</span></li>
+          <li><time>9.15 – 10.00 pm</time><span>Disco</span></li>
+          <li><time>10.00 – 10.30 pm</time><span>Clearing up, together</span></li>
+        </ol>
+      </div>
+      <figure class="poster">
+        <a href="images/agenda-2026.jpg" target="_blank" rel="noopener"><img src="images/agenda-2026-sm.jpg" width="520" height="780" loading="lazy" alt="Diwali Utsav 2026 event agenda poster"></a>
+        <figcaption>The agenda poster. Tap to open full size.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="photos" class="band">
     <div class="wrap">
       <h2>Diwali 2026 photos</h2>
       <p class="sub">Moments from Diwali 2026. Tap a photo to see it larger. Children's faces are blurred to protect their privacy.</p>
@@ -233,18 +270,21 @@
         <figure><button type="button" data-full="images/hosts-welcome.jpg" data-caption="Welcome to the evening"><img src="images/hosts-welcome-sm.jpg" width="760" height="507" loading="lazy" alt="The evening's hosts welcoming guests on stage"></button><figcaption>Welcome to the evening</figcaption></figure>
         <figure><button type="button" data-full="images/childrens-song.jpg" data-caption="The children's song"><img src="images/childrens-song-sm.jpg" width="760" height="507" loading="lazy" alt="A group of children in festive dress singing on stage, faces blurred"></button><figcaption>The children's song</figcaption></figure>
         <figure><button type="button" data-full="images/ladies-dance.jpg" data-caption="The ladies' dance"><img src="images/ladies-dance-sm.jpg" width="760" height="507" loading="lazy" alt="Women in black tops and bright flowing skirts dancing on stage"></button><figcaption>The ladies' dance</figcaption></figure>
-        <figure><button type="button" data-full="images/childrens-parade.jpg" data-caption="Our young performers in festive dress"><img src="images/childrens-parade-sm.jpg" width="760" height="507" loading="lazy" alt="Children in traditional outfits lined up on stage with their teacher, faces blurred"></button><figcaption>Our young performers in festive dress</figcaption></figure>
+        <figure><button type="button" data-full="images/childrens-parade.jpg" data-caption="Our young performers in festive dress"><img src="images/childrens-parade-sm.jpg" width="760" height="496" loading="lazy" alt="Children in traditional outfits lined up on stage with their teacher, faces blurred"></button><figcaption>Our young performers in festive dress</figcaption></figure>
         <figure><button type="button" data-full="images/dance-troupe.jpg" data-caption="A second dance troupe takes a bow"><img src="images/dance-troupe-sm.jpg" width="760" height="507" loading="lazy" alt="A group of women in colourful outfits posing on stage after their dance"></button><figcaption>A second dance troupe takes a bow</figcaption></figure>
         <figure><button type="button" data-full="images/childrens-play.jpg" data-caption="A scene from the children's play"><img src="images/childrens-play-sm.jpg" width="760" height="507" loading="lazy" alt="Three children in costume performing a play, faces blurred"></button><figcaption>A scene from the children's play</figcaption></figure>
         <figure><button type="button" data-full="images/song-performance.jpg" data-caption="A song for Diwali"><img src="images/song-performance-sm.jpg" width="760" height="507" loading="lazy" alt="A woman in a yellow sari singing in front of the club banner"></button><figcaption>A song for Diwali</figcaption></figure>
         <figure><button type="button" data-full="images/dinner-buffet.jpg" data-caption="The Diwali dinner"><img src="images/dinner-buffet-sm.jpg" width="760" height="507" loading="lazy" alt="Guests serving themselves from the dinner buffet"></button><figcaption>The Diwali dinner</figcaption></figure>
-        <figure><button type="button" data-full="images/performers-finale.jpg" data-caption="All our young performers together"><img src="images/performers-finale-sm.jpg" width="760" height="507" loading="lazy" alt="The full cast of young performers in costume on stage, faces blurred"></button><figcaption>All our young performers together</figcaption></figure>
+        <figure><button type="button" data-full="images/performers-finale.jpg" data-caption="The whole cast and team together"><img src="images/performers-finale-sm.jpg" width="760" height="569" loading="lazy" alt="The organisers with the full cast of young performers on stage, children's faces blurred"></button><figcaption>The whole cast and team together</figcaption></figure>
+        <figure><button type="button" data-full="images/awards-presentation.jpg" data-caption="Certificates and thanks for our performers"><img src="images/awards-presentation-sm.jpg" width="760" height="570" loading="lazy" alt="A group of women in festive outfits holding certificates and a trophy on stage"></button><figcaption>Certificates and thanks for our performers</figcaption></figure>
+        <figure><button type="button" data-full="images/trophy-moment.jpg" data-caption="Every young performer took home a trophy"><img src="images/trophy-moment-sm.jpg" width="570" height="760" loading="lazy" alt="A child holding a trophy with an organiser in front of the club banner, child's face blurred"></button><figcaption>Every young performer took home a trophy</figcaption></figure>
+        <figure><button type="button" data-full="images/evening-smiles.jpg" data-caption="Smiles all evening"><img src="images/evening-smiles-sm.jpg" width="570" height="760" loading="lazy" alt="A smiling couple in festive outfits on stage"></button><figcaption>Smiles all evening</figcaption></figure>
         <figure><button type="button" data-full="images/stage-backdrop.jpg" data-caption="The stage, ready for the evening"><img src="images/stage-backdrop-sm.jpg" width="760" height="507" loading="lazy" alt="The decorated stage with the Dharmik Fusion Cultural Club banner and a Happy Diwali backdrop"></button><figcaption>The stage, ready for the evening</figcaption></figure>
       </div>
     </div>
   </section>
 
-  <section id="diwali-2023" class="band">
+  <section id="diwali-2023">
     <div class="wrap">
       <p class="label">Where it began</p>
       <h2>Diwali 2023</h2>
@@ -261,7 +301,7 @@
     </div>
   </section>
 
-  <section id="videos">
+  <section id="videos" class="band">
     <div class="wrap videos">
       <div>
         <h2>Videos</h2>
@@ -281,27 +321,70 @@
     <div class="wrap">
       <p class="label">Thank you</p>
       <h2>Meet our sponsors</h2>
-      <p class="sub">Our celebrations happen because local businesses stand with us. Thank you to our partners for lighting up our Diwali. Please support them in return.</p>
-      <div class="sponsors">
+      <p class="sub">Our celebrations happen because local businesses stand with us. Heartfelt thanks to the six sponsors and partners who made Diwali Utsav 2026 possible. Please support them in return.</p>
+      <div class="sponsor-group">
+        <h3 class="tier-head gold-head">Gold sponsor</h3>
+        <div class="sponsors one">
         <article class="sponsor">
-          <div class="mono" aria-hidden="true">D</div>
+          <img class="logo" src="images/sponsor-idealistic.jpg" alt="Idealistic logo" loading="lazy">
           <div>
-            <p class="role">Proudly supported by</p>
+            <h3>Idealistic</h3>
+            <p>Mortgage and insurance services. Idealistic was our headline sponsor for Diwali Utsav 2026, and we're grateful for their generous support. Buying a home, remortgaging or reviewing your cover? They're the people to talk to.</p>
+          </div>
+        </article>
+        </div>
+        <h3 class="tier-head">Silver sponsors</h3>
+        <div class="sponsors">
+        <article class="sponsor">
+          <img class="logo" src="images/sponsor-divas-beauty.jpg" alt="Diva's Beauty logo" loading="lazy">
+          <div>
             <h3>Diva's Beauty</h3>
-            <p>Beauty and makeup services</p>
-            <p class="addr">337 Bexley Road, Erith DA8 3EX</p>
+            <p>Beauty and makeup services from a local salon, perfect for getting festival-ready.</p>
+            <p class="addr">337 Bexley Road, Northumberland Heath, Erith</p>
           </div>
         </article>
         <article class="sponsor">
-          <div class="mono" aria-hidden="true">C</div>
+          <img class="logo" src="images/sponsor-lq.jpg" alt="L&amp;Q logo" loading="lazy">
           <div>
-            <p class="role">Catering partner</p>
-            <h3>Chillika</h3>
-            <p>Authentic Indian street food, Bexleyheath</p>
+            <h3>L&amp;Q</h3>
+            <p>Supporting community life at The Quarry in Erith, the neighbourhood many of our club families call home.</p>
+          </div>
+        </article>
+        </div>
+        <h3 class="tier-head">Catering partner</h3>
+        <div class="sponsors one">
+        <article class="sponsor">
+          <img class="logo" src="images/sponsor-chillika.jpg" alt="Chillika Restaurant logo" loading="lazy">
+          <div>
+            <h3>Chillika Restaurant</h3>
+            <p>Authentic Indian street food from Bexleyheath. Chillika served our Diwali starters and dinner, with plenty of vegetarian and non-vegetarian choice for every family.</p>
             <a href="https://chillika.co.uk" target="_blank" rel="noopener">chillika.co.uk</a>
           </div>
         </article>
+        </div>
+        <h3 class="tier-head">Supporter sponsors</h3>
+        <div class="sponsors">
+        <article class="sponsor">
+          <img class="logo" src="images/sponsor-apna-stores.jpg" alt="APNA Stores logo" loading="lazy">
+          <div>
+            <h3>APNA Stores</h3>
+            <p>Your local store for everyday essentials, right here in Erith.</p>
+            <p class="addr">1 Pembroke Road, Erith DA8 1DB</p>
+          </div>
+        </article>
+        <article class="sponsor">
+          <img class="logo" src="images/sponsor-fox-estates.jpg" alt="Fox Estates logo" loading="lazy">
+          <div>
+            <h3>Fox Estates</h3>
+            <p>Estate agents backing local community events and the families who make our neighbourhood what it is.</p>
+          </div>
+        </article>
+        </div>
       </div>
+      <figure class="poster thanks-poster">
+        <a href="images/sponsors-2026.jpg" target="_blank" rel="noopener"><img src="images/sponsors-2026-sm.jpg" width="520" height="696" loading="lazy" alt="Diwali Utsav 2026 thank-you poster for our sponsors and partners"></a>
+        <figcaption>Our thank-you poster to all six sponsors. Tap to open full size.</figcaption>
+      </figure>
 
       <div class="stats" aria-label="Our Diwali celebration at a glance">
         <div><strong>~100</strong><span>guests and families</span></div>
