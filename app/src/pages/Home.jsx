@@ -3,7 +3,7 @@ import { sponsorGroups } from '../data/sponsors.js';
 
 const sections = [
   ['/diwali-2026', 'images/women-together-sm.jpg', 'Diwali 2026', 'The story and programme of our Diwali Utsav, Saturday 14 November 2026.'],
-  ['/gallery', 'images/hosts-welcome-sm.jpg', 'Gallery', 'Photos from Diwali 2026 and from where it all began in 2023.'],
+  ['/gallery', 'images/lotus-backdrop-friends-sm.jpg', 'Gallery', 'Photos from Diwali 2026 and from where it all began in 2023.'],
   ['/videos', 'videos/gentlemens-dance.jpg', 'Videos', "Highlights from the stage, including the gentlemen's dance."],
   ['/sponsors', 'images/awards-presentation-sm.jpg', 'Sponsors', 'Meet the businesses who made it possible, and find out how to join them.'],
 ];

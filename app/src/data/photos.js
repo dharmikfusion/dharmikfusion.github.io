@@ -42,6 +42,13 @@ export const photos2026 = [
     "alt": "A group of children in festive dress singing on stage, faces blurred"
   },
   {
+    "name": "childrens-choir",
+    "caption": "Our young singers on stage",
+    "w": 760,
+    "h": 503,
+    "alt": "A group of children in festive outfits singing in front of the club banner, faces blurred"
+  },
+  {
     "name": "ladies-dance",
     "caption": "The ladies' dance",
     "w": 760,
@@ -70,13 +77,6 @@ export const photos2026 = [
     "alt": "A group of women in colourful outfits posing on stage after their dance"
   },
   {
-    "name": "childrens-play",
-    "caption": "A scene from the children's play",
-    "w": 760,
-    "h": 507,
-    "alt": "Three children in costume performing a play, faces blurred"
-  },
-  {
     "name": "solo-dance",
     "caption": "A solo dance performance",
     "w": 507,
@@ -85,7 +85,7 @@ export const photos2026 = [
   },
   {
     "name": "young-singer",
-    "caption": "A young singer takes the mic",
+    "caption": "Young talent",
     "w": 760,
     "h": 507,
     "alt": "A young performer singing into a microphone, face blurred"
@@ -96,6 +96,20 @@ export const photos2026 = [
     "w": 760,
     "h": 507,
     "alt": "A woman in a yellow sari singing in front of the club banner"
+  },
+  {
+    "name": "lotus-backdrop-friends",
+    "caption": "Friends at the lotus backdrop",
+    "w": 760,
+    "h": 503,
+    "alt": "Eight women in colourful festive outfits smiling in front of a lotus flower backdrop"
+  },
+  {
+    "name": "childrens-play",
+    "caption": "A scene from the children's play",
+    "w": 760,
+    "h": 507,
+    "alt": "Three children in costume performing a play, faces blurred"
   },
   {
     "name": "audience",
@@ -119,6 +133,13 @@ export const photos2026 = [
     "alt": "Guests serving themselves from the dinner buffet"
   },
   {
+    "name": "club-cake",
+    "caption": "The Dharmik Fusion celebration cake",
+    "w": 760,
+    "h": 593,
+    "alt": "A celebration cake decorated with the Dharmik Fusion Cultural Club banner"
+  },
+  {
     "name": "performers-finale",
     "caption": "The whole Ram Leela cast and team together",
     "w": 760,
@@ -131,20 +152,6 @@ export const photos2026 = [
     "w": 760,
     "h": 570,
     "alt": "A group of women in festive outfits holding certificates and a trophy on stage"
-  },
-  {
-    "name": "trophy-moment",
-    "caption": "Every young performer took home a trophy",
-    "w": 570,
-    "h": 760,
-    "alt": "A child holding a trophy with an organiser in front of the club banner, child's face blurred"
-  },
-  {
-    "name": "evening-smiles",
-    "caption": "Smiles all evening",
-    "w": 570,
-    "h": 760,
-    "alt": "A smiling couple in festive outfits on stage"
   },
   {
     "name": "play-props",
@@ -190,13 +197,6 @@ export const photos2023 = [
     "w": 570,
     "h": 760,
     "alt": "A woman in a sari giving a speech on stage"
-  },
-  {
-    "name": "2023-certificate",
-    "caption": "Celebrating our performers",
-    "w": 506,
-    "h": 760,
-    "alt": "A young performer receiving a certificate on stage, face blurred"
   },
   {
     "name": "2023-backstage",
