@@ -3,8 +3,8 @@ export const photos2026 = [
     "name": "women-together",
     "caption": "The ladies of Dharmik Fusion, Diwali 2026",
     "w": 760,
-    "h": 325,
-    "alt": "A large group of women in colourful saris and festive outfits celebrating together, young faces blurred"
+    "h": 355,
+    "alt": "A large group of women in colourful saris and festive outfits together after the celebration, two children's faces blurred"
   },
   {
     "name": "dance-finale",
