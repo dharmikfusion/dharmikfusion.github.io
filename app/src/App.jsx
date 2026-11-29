@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { Routes, Route, useLocation, Navigate } from 'react-router-dom';
 import Header from './components/Header.jsx';
 import Footer from './components/Footer.jsx';
+import PageNext from './components/PageNext.jsx';
 import Home from './pages/Home.jsx';
 import Diwali2026 from './pages/Diwali2026.jsx';
 import Gallery from './pages/Gallery.jsx';
@@ -39,6 +40,7 @@ export default function App() {
           <Route path="/contact" element={<Contact />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
+        <PageNext />
       </main>
       <Footer />
     </>
