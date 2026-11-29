@@ -8,7 +8,7 @@ export const photos2026 = [
   },
   {
     "name": "dance-finale",
-    "caption": "The ladies' dance finale",
+    "caption": "The ladies' dance performers",
     "w": 760,
     "h": 507,
     "alt": "Dancers in bright flowing skirts striking a final pose in front of the Dharmik Fusion Cultural Club banner"
@@ -120,7 +120,7 @@ export const photos2026 = [
   },
   {
     "name": "performers-finale",
-    "caption": "The whole cast and team together",
+    "caption": "The whole Ram Leela cast and team together",
     "w": 760,
     "h": 569,
     "alt": "The organisers with the full cast of young performers on stage, children's faces blurred"
