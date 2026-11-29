@@ -118,9 +118,26 @@
   .sponsor .role { margin: 0 0 4px; font-weight: 700; font-size: .75rem; letter-spacing: .2em; text-transform: uppercase; color: var(--df-teal); }
   .mono { flex: none; width: 56px; height: 56px; display: grid; place-items: center; background: var(--df-navy); color: var(--df-gold); font: 700 1.6rem var(--df-font-heading); border-radius: 50%; }
   .pitch { background: var(--df-sand); border-radius: 10px; padding: 24px; display: grid; gap: 12px; justify-items: start; }
-  .pitch h3 { margin: 0; font: 700 1.5rem/1.3 var(--df-font-heading); }
-  .pitch p, .pitch ul { margin: 0; max-width: 44rem; }
-  .pitch ul { padding-left: 1.2em; display: grid; gap: 4px; }
+  .pitch p { margin: 0; max-width: 44rem; font-weight: 600; }
+
+  .sponsor .addr { font-size: .92rem; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: 0; margin: 8px 0 40px; border-block: 2px solid var(--df-gold); }
+  .stats div { display: grid; gap: 2px; text-align: center; padding: 18px 12px; }
+  .stats strong { font: 700 clamp(1.6rem, 4vw, 2rem)/1.2 var(--df-font-heading); color: var(--df-red); }
+  .stats span { font-size: .95rem; }
+  .block-title { margin: 0 0 16px; font: 700 clamp(1.5rem, 4vw, 1.9rem)/1.3 var(--df-font-heading); }
+  .whys { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); gap: 16px; margin-bottom: 40px; }
+  .why { background: var(--df-white); border-left: 4px solid var(--df-teal); border-radius: 8px; padding: 16px 18px; }
+  .why h4, .tier h4 { margin: 0 0 4px; font: 700 1.1rem/1.3 var(--df-font-body); color: var(--df-navy); }
+  .why p, .tier p { margin: 0; }
+  .tiers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 16px; margin-bottom: 28px; }
+  .tier { border-radius: 10px; padding: 18px; background: var(--df-white); border: 2px solid var(--df-sand); text-align: center; }
+  .tier.gold { border-color: var(--df-gold); background: #FFF0C7; }
+  .tier.gold h4 { color: var(--df-red); }
+  .tier.silver { border-color: #9EA3BF; }
+  .tier.supporter { border-color: var(--df-teal); }
+  .tier.inkind { border: 2px dashed var(--df-gold); background: transparent; }
+  .pitch { align-items: center; }
 
   /* Get connected */
   .connect { display: grid; gap: 16px; justify-items: center; text-align: center; }
@@ -264,35 +281,54 @@
     <div class="wrap">
       <p class="label">Thank you</p>
       <h2>Meet our sponsors</h2>
-      <p class="sub">Our celebrations happen because local businesses stand with us. Their support helps pay for the hall, the stage, the decorations and the moments families remember all year. Please support them in return.</p>
+      <p class="sub">Our celebrations happen because local businesses stand with us. Thank you to our partners for lighting up our Diwali. Please support them in return.</p>
       <div class="sponsors">
+        <article class="sponsor">
+          <div class="mono" aria-hidden="true">D</div>
+          <div>
+            <p class="role">Proudly supported by</p>
+            <h3>Diva's Beauty</h3>
+            <p>Beauty and makeup services</p>
+            <p class="addr">337 Bexley Road, Erith DA8 3EX</p>
+          </div>
+        </article>
         <article class="sponsor">
           <div class="mono" aria-hidden="true">C</div>
           <div>
             <p class="role">Catering partner</p>
-            <h3>Chillika Restaurant</h3>
-            <p>Chillika fed our whole community at Diwali, with a generous spread of vegetarian and non-vegetarian dishes.</p>
+            <h3>Chillika</h3>
+            <p>Authentic Indian street food, Bexleyheath</p>
             <a href="https://chillika.co.uk" target="_blank" rel="noopener">chillika.co.uk</a>
           </div>
         </article>
-        <article class="sponsor">
-          <div class="mono" aria-hidden="true">D</div>
-          <div>
-            <p class="role">Event sponsor</p>
-            <h3>Diva's Beauty</h3>
-            <p>A local beauty salon in Northumberland Heath, proudly supporting families and culture in our neighbourhood.</p>
-          </div>
-        </article>
       </div>
+
+      <div class="stats" aria-label="Our Diwali celebration at a glance">
+        <div><strong>~100</strong><span>guests and families</span></div>
+        <div><strong>Live</strong><span>cultural performances</span></div>
+        <div><strong>Music</strong><span>dance and festive fun</span></div>
+        <div><strong>Feast</strong><span>veg and non-veg dinner</span></div>
+      </div>
+
+      <h3 class="block-title">Why sponsor us?</h3>
+      <div class="whys">
+        <div class="why"><h4>Local reach</h4><p>Meet families who live and shop right here in Belvedere, Erith and Bexley.</p></div>
+        <div class="why"><h4>Community goodwill</h4><p>Be seen supporting a much-loved cultural celebration for all ages.</p></div>
+        <div class="why"><h4>Lasting visibility</h4><p>Your brand on our flyers, stage banner, website and shared event photos.</p></div>
+        <div class="why"><h4>Engaged audience</h4><p>A full evening where guests stay, mingle and enjoy, not a passing crowd.</p></div>
+      </div>
+
+      <h3 class="block-title">Ways to partner with us</h3>
+      <div class="tiers">
+        <div class="tier gold"><h4>Gold</h4><p>Headline sponsor. Top logo on all flyers and the stage banner, an on-stage thank-you and a display stall.</p></div>
+        <div class="tier silver"><h4>Silver</h4><p>Logo on our flyers and website, and a mention on stage.</p></div>
+        <div class="tier supporter"><h4>Supporter</h4><p>Your name on our website and our thank-you board.</p></div>
+        <div class="tier inkind"><h4>In-kind</h4><p>Food, décor, prizes or printing, credited just like cash support.</p></div>
+      </div>
+
       <div class="pitch">
-        <h3>Become a sponsor</h3>
-        <p>Dharmik Fusion Cultural Club brings together families from across Erith to celebrate the festivals, food, music and dance of India, all through the year. Sponsoring the club puts your business in front of a warm, loyal local audience and shows you care about the community you serve.</p>
-        <ul>
-          <li>Meet local families face to face at our celebrations</li>
-          <li>Be thanked on our website and on stage</li>
-          <li>Help keep our events open and affordable for everyone</li>
-        </ul>
-        <a class="btn" href="mailto:dharmikfusion@gmail.com?subject=Sponsoring%20Dharmik%20Fusion%20Cultural%20Club">Talk to us about sponsorship</a>
+        <p>Want to reach local families and be part of the celebration? We'd love to talk.</p>
+        <a class="btn" href="mailto:dharmikfusion@gmail.com?subject=Sponsoring%20Dharmik%20Fusion%20Cultural%20Club">Become a sponsor</a>
       </div>
     </div>
   </section>
